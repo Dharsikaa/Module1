@@ -14,7 +14,7 @@ y='a'
 print(x)
 print(y)
 ```
-
+## Output
 <img width="93" height="147" alt="image" src="https://github.com/user-attachments/assets/7afcc416-8bc6-4e36-94b9-8839d1017a14" />
 
 ## Result
